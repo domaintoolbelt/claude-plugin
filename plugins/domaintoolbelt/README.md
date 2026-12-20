@@ -29,7 +29,7 @@ You can also just ask, for example "is brewly.com worth $2,000?", and the right 
 
 ## Sign in
 
-The plugin connects to `https://mcp.domaintoolbelt.com/account`. The first call opens our Connect screen: sign in (a free account works), pick Full access or Read only, and allow. A free account has 10,000 credits a month, up to 500 a day. Paid plans add sales, history and due-diligence data. See [plans](https://domaintoolbelt.com/pricing) and the [MCP docs](https://domaintoolbelt.com/mcp).
+The plugin connects to `https://mcp.domaintoolbelt.com/account`. The first call opens our Connect screen: sign in (a free account works), pick Full access or Read only, and allow. A free account has 2,000 credits a month, up to 200 a day. Paid plans add sales, history and due-diligence data. See [plans](https://domaintoolbelt.com/pricing) and the [MCP docs](https://domaintoolbelt.com/mcp).
 
 ## Privacy
 
